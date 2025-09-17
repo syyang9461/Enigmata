@@ -16,7 +16,7 @@ Encryption Method: {solution}
 What's the corresponding plaintext?
 """.strip()
 
-df_plaintext = pd.read_csv("verifiable_tasks/tasks/crypto_KKA/sentences_plaintext.csv")
+df_plaintext = pd.read_csv("recipe/zyphra/data/enigmata/verifiable_tasks/tasks/crypto_KKA/sentences_plaintext.csv")
 
 def get_plaintext_of_length(n):
     while True:

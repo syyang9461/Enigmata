@@ -54,7 +54,7 @@ def generate(count=100, difficulty='medium', language='en', split="train"):
             "task_name": "sixteen_puzzle",    
             "ability": "logic_puzzle", 
             "language": language,
-            "meta": {
+            "meta": json.dumps({
                 "id":"16-puzzle_"+difficulty+str(i),
                 "question": board,
                 "answer": board,
@@ -66,7 +66,7 @@ def generate(count=100, difficulty='medium', language='en', split="train"):
                 "dataset_name": "sixteen_puzzle", 
                 "difficulty_level": difficulty,
                 "language": language,
-            }
+            })
         }
 
 def save_to_jsonl(of1, of2, count, lange='en'):

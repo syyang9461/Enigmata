@@ -66,7 +66,7 @@ def generate(count, difficulty='medium', language='en', split="train"):
             "task_name": "sudoku2",    
             "ability": "logic_puzzle", 
             "language": language,
-            "meta": {
+            "meta": json.dumps({
                 "id":"sudoku2_"+difficulty+'_'+str(i),
                 "question": puzzle,
                 "holes":holes,
@@ -78,7 +78,7 @@ def generate(count, difficulty='medium', language='en', split="train"):
                 "dataset_name": "sudoku2", 
                 "difficulty_level": difficulty,
                 "language": language,
-            },
+            }),
         }
 
 def save_to_jsonl(of1, of2, count, lange='en'):

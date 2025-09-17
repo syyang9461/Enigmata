@@ -139,7 +139,7 @@ def generate(count , difficulty='naive', language='en', split="train"):
             "task_name": "magic_square",    
             "ability": "logic_puzzle", 
             "language": language,
-            "meta": {
+            "meta": json.dumps({
                 "id":"magic_square_"+difficulty+'_'+str(i),
                 "question": puzzle,
                 "masks": len(mask_ids),
@@ -151,7 +151,7 @@ def generate(count , difficulty='naive', language='en', split="train"):
                 "dataset_name": "magic_square", 
                 "difficulty_level": difficulty,
                 "language": language,
-            },
+            }),
         }
 
 

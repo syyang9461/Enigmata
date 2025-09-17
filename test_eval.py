@@ -13,11 +13,11 @@ def dummy_verify(solution_str, answer, meta):
 # Register all available task verifiers
 registried_tasks = {}
 try:
-    folder_path = 'verifiable_tasks/tasks'
+    folder_path = 'recipe/zyphra/data/enigmata/verifiable_tasks/tasks'
     for task in os.listdir(folder_path):
         if os.path.isdir(os.path.join(folder_path, task)):
             try:
-                module = importlib.import_module(f'verifiable_tasks.tasks.{task}.verifier')
+                module = importlib.import_module(f'recipe.zyphra.data.enigmata.verifiable_tasks.tasks.{task}.verifier')
                 registried_tasks[task] = module.verify
             except Exception:
                 continue

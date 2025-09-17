@@ -14,8 +14,8 @@ Use the example above to decode:
 {ciphertext}
 """.strip()
 
-df_plaintext = pd.read_csv("verifiable_tasks/tasks/crypto_KPA/sentences_plaintext.csv")
-df_hint = pd.read_csv("verifiable_tasks/tasks/crypto_KPA/sentences_hint.csv")
+df_plaintext = pd.read_csv("recipe/zyphra/data/enigmata/verifiable_tasks/tasks/crypto_KPA/sentences_plaintext.csv")
+df_hint = pd.read_csv("recipe/zyphra/data/enigmata/verifiable_tasks/tasks/crypto_KPA/sentences_hint.csv")
 
 def get_plaintext_of_length(n):
     while True:
